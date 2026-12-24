@@ -1,0 +1,19 @@
+# Compiled classes
+bin/
+out/
+*.class
+
+# Eclipse
+.settings/
+.classpath
+.project
+.metadata/
+
+# IntelliJ IDEA / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
